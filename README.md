@@ -126,14 +126,5 @@ Customer spending prediction can help businesses:
 - Develop an interactive dashboard for spending predictions.
 - Deploy the model through a web application.
 
-## 👩‍💻 Author
-
 **Vashvi Gupta**
 
-MBA – Business Analytics
-
-Interested in Data Analytics, Business Intelligence, and Machine Learning.
-
----
-
-⭐ If you find this project useful, feel free to explore the repository!
